@@ -24,7 +24,7 @@ const nextConfig: NextConfig = {
   // Tests run their own server next to `pnpm dev`; a separate build folder avoids the dev lock.
   distDir: process.env.NEXT_DIST_DIR || '.next',
   // Only for the recorded demo's static export, which lives under a GitHub Pages project path.
-  // Accepts "FrictionLens" or "/FrictionLens" (Git Bash rewrites a leading slash into a Windows path).
+  // Accepts "Friction-Lens" or "/Friction-Lens" (Git Bash rewrites a leading slash into a Windows path).
   basePath: process.env.NEXT_BASE_PATH ? `/${process.env.NEXT_BASE_PATH.replace(/^\/+|\/+$/g, '')}` : undefined,
   reactStrictMode: true,
   poweredByHeader: false,

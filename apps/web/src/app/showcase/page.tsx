@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   description: 'A real FrictionLens test of a demo shop with eight planted usability problems: every persona replay, finding and the report.',
 };
 
-const REPO = 'https://github.com/MightyLjay/FrictionLens';
+const REPO = 'https://github.com/MightyLjay/Friction-Lens';
 
 /**
  * The recorded demo: one finished test of the bundled demo shop, read-only. It needs no

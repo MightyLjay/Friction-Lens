@@ -1,7 +1,7 @@
 // Saves the recorded demo (/showcase) as static files for GitHub Pages (DEPLOY.md, "Recorded demo").
 //
 // Needs the web app built and running with NEXT_BASE_PATH set to the Pages path (default
-// /FrictionLens), on a database where `pnpm seed:demo` has run. Screenshots are copied
+// /Friction-Lens), on a database where `pnpm seed:demo` has run. Screenshots are copied
 // straight from the local storage folder the seed wrote to.
 //
 //   node scripts/export-showcase.mjs --url http://127.0.0.1:3220 --dist apps/web/.next-showcase \
@@ -13,13 +13,13 @@ import { parseArgs } from 'node:util';
 const { values } = parseArgs({
   options: {
     url: { type: 'string', default: 'http://127.0.0.1:3220' },
-    base: { type: 'string', default: '/FrictionLens' },
+    base: { type: 'string', default: '/Friction-Lens' },
     dist: { type: 'string', default: 'apps/web/.next-showcase' },
     storage: { type: 'string', default: '.local/storage' },
     out: { type: 'string', default: 'showcase-site' },
   },
 });
-// Accepts "FrictionLens" or "/FrictionLens" (Git Bash rewrites a leading slash into a Windows path).
+// Accepts "Friction-Lens" or "/Friction-Lens" (Git Bash rewrites a leading slash into a Windows path).
 const base = `/${values.base.replace(/^\/+|\/+$/g, '')}`;
 const out = path.resolve(values.out);
 

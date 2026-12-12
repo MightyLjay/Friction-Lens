@@ -14,7 +14,7 @@ Last updated **2026-12-10**, after the fourth build session (phase 10: hardening
 - All phases (0–10) and the live demo mode are built. The work was merged into `main` on 2026-12-10; the Hugging Face Space builds `main`.
 - `pnpm typecheck`, `pnpm lint` and `pnpm test` pass. `pnpm test:e2e` passes (Playwright, sign-up to PDF). CI runs all of them on every push, and builds and boots the Docker images.
 - What is left needs real accounts and keys, or Docker. See "Definition of done (spec §14)" below.
-- **Recorded demo (live):** <https://mightyljay.github.io/FrictionLens/> serves a saved copy of one real test (all 18 replays and the report) from the `gh-pages` branch; the portfolio links to it. To record a new one, see DEPLOY.md → "Recorded demo".
+- **Recorded demo (live):** <https://mightyljay.github.io/Friction-Lens/> serves a saved copy of one real test (all 18 replays and the report) from the `gh-pages` branch; the portfolio links to it. To record a new one, see DEPLOY.md → "Recorded demo".
 - **Live demo mode:** `DEMO_MODE` and `deploy/huggingface/` run a one-click sandbox in one container (DEPLOY.md → "Live demo"). Hugging Face now charges for Docker Spaces, so it isn't hosted. CI builds the image, boots it and waits until its worker records the sample report.
 
 ## Definition of done (spec §14)
@@ -123,10 +123,10 @@ That session (a Linux cloud container) tested every page and action in a browser
 
 ## Repository
 
-The code is on GitHub at https://github.com/MightyLjay/FrictionLens. The repo is public, and the branch is `main`. On any computer, clone it and then follow "Running it locally" above:
+The code is on GitHub at https://github.com/MightyLjay/Friction-Lens. The repo is public, and the branch is `main`. On any computer, clone it and then follow "Running it locally" above:
 
 ```powershell
-git clone https://github.com/MightyLjay/FrictionLens.git
+git clone https://github.com/MightyLjay/Friction-Lens.git
 ```
 
 - **Not in the repo:** `.env`, `.local/` and `node_modules/`. `pnpm install` and `pnpm bootstrap` recreate them.

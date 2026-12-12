@@ -44,7 +44,7 @@ To try the container locally: `docker build -t frictionlens-demo deploy/huggingf
 
 ## Recorded demo (free, GitHub Pages)
 
-A free alternative to the live demo: one finished test of the demo shop, saved as static files and served by GitHub Pages at <https://mightyljay.github.io/FrictionLens/>. Visitors watch every persona's replay and read the full report, but can't start runs. The page is `/showcase` in the web app; `scripts/export-showcase.mjs` saves it with its scripts, styles and screenshots.
+A free alternative to the live demo: one finished test of the demo shop, saved as static files and served by GitHub Pages at <https://mightyljay.github.io/Friction-Lens/>. Visitors watch every persona's replay and read the full report, but can't start runs. The page is `/showcase` in the web app; `scripts/export-showcase.mjs` saves it with its scripts, styles and screenshots.
 
 It stays current by itself: the **Recorded demo** GitHub Action (`.github/workflows/showcase.yml`) records a new test and republishes `gh-pages` whenever the app changes on `main`. You can also run it by hand from the Actions tab.
 
@@ -55,7 +55,7 @@ To record and publish one from your own machine instead (with Postgres running a
 3. Build and start the web app under the Pages path. In PowerShell:
 
    ```powershell
-   $env:NEXT_BASE_PATH = 'FrictionLens'; $env:NEXT_DIST_DIR = '.next-showcase'
+   $env:NEXT_BASE_PATH = 'Friction-Lens'; $env:NEXT_DIST_DIR = '.next-showcase'
    pnpm --filter @fl/web build
    pnpm --filter @fl/web exec next start --port 3220
    ```

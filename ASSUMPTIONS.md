@@ -159,7 +159,7 @@ These are decisions made without asking, as spec §1 and §14 require. This list
 
 - **A saved test instead of a hosted app.** The full app needs a server with a browser and about 2 GB of memory, which no free host offers without a card. The portfolio links to a static copy of one real test instead, and says it is a saved copy.
 - **Built from the real app.** `/showcase` reuses the landing page's replay player and the public report view, so the copy looks exactly like the product. The export saves the server-rendered page plus the build's static files, so the page still hydrates and the run picker works without a server.
-- **Base path.** GitHub Pages serves a project site under `/FrictionLens/`, so the export build sets Next.js's `basePath`; media URLs, which the app writes without it, are rewritten by the export script.
+- **Base path.** GitHub Pages serves a project site under `/Friction-Lens/`, so the export build sets Next.js's `basePath`; media URLs, which the app writes without it, are rewritten by the export script.
 - **Opens on the most confusing run.** The replay starts on the run with the highest confusion score, as the landing page's hero replay does.
 
 ## Wildcards and public suffixes

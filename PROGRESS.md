@@ -197,7 +197,7 @@ Next steps, in order: [HANDOFF.md](HANDOFF.md).
   - `scripts/export-showcase.mjs` saves it as static files. `NEXT_BASE_PATH` builds the app under the GitHub Pages path.
   - DEPLOY.md, "Recorded demo".
   - Wording fix: the replay model is a scripted stand-in written for the demo shop, not recorded AI output. The banner and docs now say so.
-- **Verified:** a fresh recording (15 of 18 runs completed; Alex, the keyboard-only persona, gives up on all three) exported to 11 MB. Served under `/FrictionLens/` like GitHub Pages: the page hydrates, the run grid switches replays, all 140 screenshots load, no console errors or failed requests, axe finds nothing in light or dark, and nothing scrolls sideways at phone width.
+- **Verified:** a fresh recording (15 of 18 runs completed; Alex, the keyboard-only persona, gives up on all three) exported to 11 MB. Served under `/Friction-Lens/` like GitHub Pages: the page hydrates, the run grid switches replays, all 140 screenshots load, no console errors or failed requests, axe finds nothing in light or dark, and nothing scrolls sideways at phone width.
 
 ## CI and a verification fix (2026-12-10)
 

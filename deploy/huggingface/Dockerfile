@@ -38,7 +38,7 @@ RUN (id -u 1000 >/dev/null 2>&1 || useradd -m -u 1000 fl) \
 USER 1000
 WORKDIR /app
 
-ARG FL_REPO=https://github.com/MightyLjay/FrictionLens.git
+ARG FL_REPO=https://github.com/MightyLjay/Friction-Lens.git
 ARG FL_REF=main
 RUN git clone --depth 1 --branch "$FL_REF" "$FL_REPO" . && git log -1 --format='Building %h: %s'
 

@@ -23,6 +23,6 @@ watch the replays and read the ranked findings.
 - The Space resets when it restarts, and it sleeps after two days without visitors. The
   first visit after that takes a few minutes.
 
-Source code and full setup: <https://github.com/MightyLjay/FrictionLens>. This Space builds
+Source code and full setup: <https://github.com/MightyLjay/Friction-Lens>. This Space builds
 from that repository (see its DEPLOY.md, "Live demo"); only this README and the Dockerfile
 live here.
